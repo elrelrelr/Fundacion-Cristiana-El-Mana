@@ -535,6 +535,25 @@
     "src": "assets/optimized/carousel-202602-1280.webp",
     "thumb": "assets/optimized/carousel-202602-thumb.webp"
   },
+  "CEL2025.png": {
+    "width": 1050,
+    "height": 500,
+    "variants": [
+      {
+        "width": 400,
+        "src": "assets/optimized/CEL2025-400.webp"
+      },
+      {
+        "width": 800,
+        "src": "assets/optimized/CEL2025-800.webp"
+      },
+      {
+        "width": 1050,
+        "src": "assets/optimized/CEL2025-1050.webp"
+      }
+    ],
+    "src": "assets/optimized/CEL2025-1050.webp"
+  },
   "claudia.jpg": {
     "width": 720,
     "height": 1101,
@@ -572,6 +591,17 @@
       }
     ],
     "src": "assets/optimized/directora-1280.webp"
+  },
+  "FGU.png": {
+    "width": 300,
+    "height": 300,
+    "variants": [
+      {
+        "width": 300,
+        "src": "assets/optimized/FGU-300.webp"
+      }
+    ],
+    "src": "assets/optimized/FGU-300.webp"
   },
   "fondo.png": {
     "width": 1024,

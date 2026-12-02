@@ -272,6 +272,34 @@ await test('Programa: módulos, requisitos, video introductorio y enlace de insc
   assert.match(page.url(), /inscripcion.html\?programa=pnl/);
   assert.equal(await page.locator('[name="programa"]').inputValue(), 'pnl');
 });
+await test('Diplomados: sección de convenio antes del video con logos y enlaces en nueva pestaña', async () => {
+  const diplomas = programs.filter((p) => p.category === 'diplomados');
+  assert.equal(diplomas.length, 5);
+  for (const diploma of diplomas) {
+    await go('vistas/' + diploma.file);
+    const convenio = page.locator('#convenio');
+    assert.equal(await convenio.count(), 1, diploma.file);
+    const isBeforeVideo = await page.evaluate(() => {
+      const c = document.querySelector('#convenio');
+      const v = document.querySelector('#video');
+      return Boolean(c && v && c.compareDocumentPosition(v) & Node.DOCUMENT_POSITION_FOLLOWING);
+    });
+    assert.ok(isBeforeVideo, `${diploma.file}: #convenio debe ir antes de #video`);
+    assert.equal(await convenio.locator('.alliance-card').count(), 3, diploma.file);
+    for (const img of await convenio.locator('.alliance-card img').all()) {
+      await img.evaluate((e) => e.decode());
+      assert.ok(await img.evaluate((e) => e.naturalWidth > 0), diploma.file);
+    }
+    const fguLink = convenio.locator('.alliance-card[href="https://floridaglobal.university/es/"]');
+    const celLink = convenio.locator('.alliance-card[href="https://cel.education/"]');
+    assert.equal(await fguLink.count(), 1, diploma.file);
+    assert.equal(await celLink.count(), 1, diploma.file);
+    assert.equal(await fguLink.getAttribute('target'), '_blank');
+    assert.equal(await celLink.getAttribute('target'), '_blank');
+  }
+  await go('vistas/pedagogia.html');
+  assert.equal(await page.locator('#convenio').count(), 0);
+});
 await test('Formulario: errores, preparación local, sin fetch ni credenciales almacenadas', async () => {
   await go('vistas/inscripcion.html?programa=pnl&motivo=beca');
   const requests = [];
@@ -764,9 +792,9 @@ await test('Los títulos principales conservan sus tamaños anteriores y la fuen
     [
       'vistas/PNL.html',
       [
-        [1440, [27, 57, 29, 29, 29, 29, 29, 29, 26, 29, 29, 29, 26, 33]],
-        [390, [null, 36, 27, 27, 27, 27, 27, 27, 25, 27, 27, 27, 30, 34]],
-        [320, [null, 33, 27, 27, 27, 27, 27, 27, 25, 27, 27, 27, 30, 31]],
+        [1440, [27, 57, 29, 29, 29, 29, 29, 29, 29, 26, 29, 29, 29, 26, 33]],
+        [390, [null, 36, 27, 27, 27, 27, 27, 27, 27, 25, 27, 27, 27, 30, 34]],
+        [320, [null, 33, 27, 27, 27, 27, 27, 27, 27, 25, 27, 27, 27, 30, 31]],
       ],
     ],
     [

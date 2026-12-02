@@ -3569,6 +3569,144 @@ textarea {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Convenio interinstitucional mostrado en los diplomados. */
+.alliance-banner {
+  background: linear-gradient(135deg, var(--soft) 0%, var(--tint) 100%);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--tone-ink, var(--primary-ink));
+  border-radius: 16px;
+  padding: 26px 24px;
+}
+.alliance-intro {
+  margin: 0 0 22px;
+  color: var(--muted);
+}
+.alliance-intro strong {
+  color: var(--text);
+}
+.alliance-intro a {
+  color: var(--primary-ink);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.alliance-intro a:hover {
+  color: var(--text);
+}
+.alliance-logos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.alliance-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+.alliance-card:hover,
+.alliance-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: var(--primary-ink);
+}
+.alliance-logo-stage {
+  height: 118px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  border-radius: 11px;
+  background: #ffffff;
+  border: 1px solid #dce4ef;
+  box-shadow: 0 4px 14px #142d4e0d;
+  overflow: hidden;
+}
+[data-theme='dark'] .alliance-logo-stage {
+  background: #f5f8fd;
+  border-color: #30435c;
+  box-shadow: 0 6px 18px #00000033;
+}
+.alliance-logo-stage picture {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.alliance-logo-stage img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 78px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+.alliance-logo-unimana img {
+  max-height: 92px;
+}
+.alliance-logo-fgu img {
+  max-height: 110px;
+}
+.alliance-card:hover .alliance-logo-stage img,
+.alliance-card:focus-visible .alliance-logo-stage img {
+  transform: scale(1.04);
+}
+.alliance-role {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: var(--type-eyebrow);
+  font-weight: 650;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  line-height: 1.4;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary-ink);
+  margin-bottom: 10px;
+}
+.alliance-name {
+  display: block;
+  font-family: var(--heading);
+  font-size: var(--type-subtitle);
+  font-weight: 750;
+  line-height: 1.35;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+.alliance-link {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: var(--type-small);
+  font-weight: 650;
+  color: var(--primary-ink);
+  overflow-wrap: anywhere;
+}
+.alliance-link .icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+.alliance-card:hover .alliance-link .icon,
+.alliance-card:focus-visible .alliance-link .icon {
+  transform: translate(2px, -2px);
+}
 .course-scholarships {
   background: var(--tint);
   border-radius: 16px;
@@ -4447,6 +4585,9 @@ textarea {
   }
   .course-block-heading .content-label {
     margin: 0;
+  }
+  .alliance-logos {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   }
   .admissions-hero-grid {
     gap: 55px;
@@ -6776,6 +6917,16 @@ textarea {
   .video-placeholder-icon {
     width: 56px;
     height: 56px;
+  }
+  .alliance-banner {
+    padding: 20px 16px;
+  }
+  .alliance-logos {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .alliance-logo-stage {
+    height: 98px;
   }
   .course-block .faq-list summary {
     font-size: var(--type-small);

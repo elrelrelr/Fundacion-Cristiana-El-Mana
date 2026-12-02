@@ -637,6 +637,7 @@ function youtubeId(value) {
 function programPage(p, canonicalFile = p.file) {
   const b = '../';
   const cat = categories.find((c) => c.id === p.category);
+  const isDiploma = p.category === 'diplomados';
   const apply = `inscripcion.html?programa=${p.id}#solicitud`;
   // Video introductorio: acepta un ID o enlace de YouTube en data/programas.mjs.
   // Si todavía no hay video propio, el área muestra el aviso «próximamente».
@@ -807,10 +808,12 @@ function programPage(p, canonicalFile = p.file) {
       <p class="facts-note">${escape(p.durationNote)}</p>
       <!-- Enlaces para ir directamente a las secciones de esta ficha. -->
       <nav class="course-nav" aria-label="Secciones del programa">
-        <a href="#descripcion">Descripción</a><a href="#video">Video introductorio</a
-        ><a href="#modulos">Plan de estudio</a><a href="#perfil">Perfil del egresado</a
-        ><a href="#salidas">Áreas de aplicación</a><a href="#requisitos">Requisitos</a
-        ><a href="#becas">Becas</a><a href="#comunidad">Comunidad</a><a href="#fuente">Fuente</a>
+        <a href="#descripcion">Descripción</a>${isDiploma
+          ? '<a href="#convenio">Convenio</a>'
+          : ''}<a href="#video">Video introductorio</a><a href="#modulos">Plan de estudio</a
+        ><a href="#perfil">Perfil del egresado</a><a href="#salidas">Áreas de aplicación</a
+        ><a href="#requisitos">Requisitos</a><a href="#becas">Becas</a
+        ><a href="#comunidad">Comunidad</a><a href="#fuente">Fuente</a>
       </nav>
       <div class="course-layout">
         <!-- Contenido completo del programa, tomado de data/programas.mjs. -->
@@ -839,6 +842,92 @@ function programPage(p, canonicalFile = p.file) {
                   </aside>`
               : ''}
           </section>
+          ${isDiploma
+            ? /* HTML */ `<!-- Convenio interinstitucional: visible únicamente en los 5 diplomados. -->
+                <section class="course-block" id="convenio">
+                  <div class="course-block-heading">
+                    <div>
+                      <span class="eyebrow">ALIANZA ACADÉMICA</span>
+                      <h2>Convenio interinstitucional</h2>
+                    </div>
+                    <span class="content-label">Diplomado en convenio</span>
+                  </div>
+                  <div class="alliance-banner tone-${p.tone}">
+                    <p class="alliance-intro">
+                      Este diplomado es posible gracias al convenio entre la
+                      <strong>Fundación Cristiana El Maná</strong> y
+                      <a
+                        href="https://floridaglobal.university/es/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Florida Global University</a
+                      >, por medio de su
+                      <a href="https://cel.education/" target="_blank" rel="noopener noreferrer"
+                        >Centro de Educación y Liderazgo (CEL)</a
+                      >.
+                    </p>
+                    <div class="alliance-logos">
+                      <a
+                        class="alliance-card"
+                        href="../index.html#quienes-somos"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Fundación Cristiana El Maná · UNIMANÁ (abre en una nueva pestaña)"
+                      >
+                        <span class="alliance-logo-stage">
+                          ${picture('logo.png', '../', {
+                            alt: '',
+                            cls: 'alliance-logo-unimana',
+                            sizes: '(max-width: 600px) 180px, 160px',
+                          })}
+                        </span>
+                        <span class="alliance-role">Fundación educativa</span>
+                        <strong class="alliance-name">Fundación Cristiana El Maná</strong>
+                        <span class="alliance-link"><span>UNIMANÁ</span>${icon('external')}</span>
+                      </a>
+                      <a
+                        class="alliance-card"
+                        href="https://floridaglobal.university/es/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Florida Global University — Visitar sitio oficial (abre en una nueva pestaña)"
+                      >
+                        <span class="alliance-logo-stage">
+                          ${picture('FGU.png', '../', {
+                            alt: '',
+                            cls: 'alliance-logo-fgu',
+                            sizes: '(max-width: 600px) 150px, 140px',
+                          })}
+                        </span>
+                        <span class="alliance-role">Universidad aliada</span>
+                        <strong class="alliance-name">Florida Global University</strong>
+                        <span class="alliance-link"
+                          ><span>floridaglobal.university</span>${icon('external')}</span
+                        >
+                      </a>
+                      <a
+                        class="alliance-card"
+                        href="https://cel.education/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Centro de Educación y Liderazgo (CEL) — Visitar sitio oficial (abre en una nueva pestaña)"
+                      >
+                        <span class="alliance-logo-stage">
+                          ${picture('CEL2025.png', '../', {
+                            alt: '',
+                            sizes: '(max-width: 600px) 220px, 190px',
+                          })}
+                        </span>
+                        <span class="alliance-role">Centro articulador</span>
+                        <strong class="alliance-name">Centro de Educación y Liderazgo (CEL)</strong>
+                        <span class="alliance-link"
+                          ><span>cel.education</span>${icon('external')}</span
+                        >
+                      </a>
+                    </div>
+                  </div>
+                </section>`
+            : ''}
           <!-- Video introductorio: se configura en data/programas.mjs con introVideo. -->
           <section class="course-block" id="video">
             <span class="eyebrow">CONOCE EL PROGRAMA</span>

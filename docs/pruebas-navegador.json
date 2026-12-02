@@ -1,7 +1,7 @@
 {
   "environment": "Chromium / Playwright",
   "url": "http://127.0.0.1:3000",
-  "testDate": "2026-10-30",
+  "testDate": "2026-12-02",
   "tests": [
     {
       "name": "Todos los HTML: cargan, un H1, sin desbordamiento a 1440 / 390 / 320 px",
@@ -48,6 +48,10 @@
       "passed": true
     },
     {
+      "name": "Diplomados: sección de convenio antes del video con logos y enlaces en nueva pestaña",
+      "passed": true
+    },
+    {
       "name": "Formulario: errores, preparación local, sin fetch ni credenciales almacenadas",
       "passed": true
     },
@@ -81,7 +85,8 @@
     },
     {
       "name": "Olas y moneda originales: animación real, tres velocidades y pausa accesible",
-      "passed": true
+      "passed": false,
+      "error": "The input did not match the regular expression /logovacacional/. Input:\n\n'imagenes/logo_navideño.png'\n"
     },
     {
       "name": "Cian exacto, año luminoso e iconos sociales originales con color de cada app",
@@ -221,5 +226,5 @@
   "javascriptErrors": [],
   "unexpectedAssetErrors": [],
   "externalRequestsBeforeVideo": [],
-  "passed": true
+  "passed": false
 }

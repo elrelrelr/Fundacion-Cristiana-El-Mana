@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <!-- PÁGINA GENERADA. Cambia el contenido en scripts/build.mjs y las piezas comunes en scripts/templates.mjs.
 Para colores y letras usa style.css; para acciones usa index.js. Ejecuta npm run build al terminar.
 Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de plantillas. -->
@@ -917,10 +917,11 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
         </p>
         <!-- Enlaces para ir directamente a las secciones de esta ficha. -->
         <nav class="course-nav" aria-label="Secciones del programa">
-          <a href="#descripcion">Descripción</a><a href="#video">Video introductorio</a
-          ><a href="#modulos">Plan de estudio</a><a href="#perfil">Perfil del egresado</a
-          ><a href="#salidas">Áreas de aplicación</a><a href="#requisitos">Requisitos</a
-          ><a href="#becas">Becas</a><a href="#comunidad">Comunidad</a><a href="#fuente">Fuente</a>
+          <a href="#descripcion">Descripción</a><a href="#convenio">Convenio</a
+          ><a href="#video">Video introductorio</a><a href="#modulos">Plan de estudio</a
+          ><a href="#perfil">Perfil del egresado</a><a href="#salidas">Áreas de aplicación</a
+          ><a href="#requisitos">Requisitos</a><a href="#becas">Becas</a
+          ><a href="#comunidad">Comunidad</a><a href="#fuente">Fuente</a>
         </nav>
         <div class="course-layout">
           <!-- Contenido completo del programa, tomado de data/programas.mjs. -->
@@ -974,6 +975,171 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
                   interdisciplinario; la detección mencionada se entiende en el ámbito educativo y
                   no como habilitación clínica.
                 </p>
+              </div>
+            </section>
+            <!-- Convenio interinstitucional: visible únicamente en los 5 diplomados. -->
+            <section class="course-block" id="convenio">
+              <div class="course-block-heading">
+                <div>
+                  <span class="eyebrow">ALIANZA ACADÉMICA</span>
+                  <h2>Convenio interinstitucional</h2>
+                </div>
+                <span class="content-label">Diplomado en convenio</span>
+              </div>
+              <div class="alliance-banner tone-sage">
+                <p class="alliance-intro">
+                  Este diplomado es posible gracias al convenio entre la
+                  <strong>Fundación Cristiana El Maná</strong> y
+                  <a
+                    href="https://floridaglobal.university/es/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Florida Global University</a
+                  >, por medio de su
+                  <a href="https://cel.education/" target="_blank" rel="noopener noreferrer"
+                    >Centro de Educación y Liderazgo (CEL)</a
+                  >.
+                </p>
+                <div class="alliance-logos">
+                  <a
+                    class="alliance-card"
+                    href="../index.html#quienes-somos"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Fundación Cristiana El Maná · UNIMANÁ (abre en una nueva pestaña)"
+                  >
+                    <span class="alliance-logo-stage">
+                      <picture class="alliance-logo-unimana"
+                        ><source
+                          type="image/webp"
+                          srcset="
+                            ../assets/optimized/logo-80.webp   80w,
+                            ../assets/optimized/logo-160.webp 160w,
+                            ../assets/optimized/logo-240.webp 240w,
+                            ../assets/optimized/logo-320.webp 320w
+                          "
+                          sizes="(max-width: 600px) 180px, 160px" />
+                        <img
+                          src="../imagenes/logo.png"
+                          width="1280"
+                          height="751"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                      /></picture>
+                    </span>
+                    <span class="alliance-role">Fundación educativa</span>
+                    <strong class="alliance-name">Fundación Cristiana El Maná</strong>
+                    <span class="alliance-link"
+                      ><span>UNIMANÁ</span
+                      ><svg
+                        class="icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M7 17 17 7M7 7h10v10" /></svg
+                    ></span>
+                  </a>
+                  <a
+                    class="alliance-card"
+                    href="https://floridaglobal.university/es/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Florida Global University — Visitar sitio oficial (abre en una nueva pestaña)"
+                  >
+                    <span class="alliance-logo-stage">
+                      <picture class="alliance-logo-fgu"
+                        ><source
+                          type="image/webp"
+                          srcset="../assets/optimized/FGU-300.webp 300w"
+                          sizes="(max-width: 600px) 150px, 140px" />
+                        <img
+                          src="../imagenes/FGU.png"
+                          width="300"
+                          height="300"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                      /></picture>
+                    </span>
+                    <span class="alliance-role">Universidad aliada</span>
+                    <strong class="alliance-name">Florida Global University</strong>
+                    <span class="alliance-link"
+                      ><span>floridaglobal.university</span
+                      ><svg
+                        class="icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M7 17 17 7M7 7h10v10" /></svg
+                    ></span>
+                  </a>
+                  <a
+                    class="alliance-card"
+                    href="https://cel.education/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Centro de Educación y Liderazgo (CEL) — Visitar sitio oficial (abre en una nueva pestaña)"
+                  >
+                    <span class="alliance-logo-stage">
+                      <picture class=""
+                        ><source
+                          type="image/webp"
+                          srcset="
+                            ../assets/optimized/CEL2025-400.webp   400w,
+                            ../assets/optimized/CEL2025-800.webp   800w,
+                            ../assets/optimized/CEL2025-1050.webp 1050w
+                          "
+                          sizes="(max-width: 600px) 220px, 190px" />
+                        <img
+                          src="../imagenes/CEL2025.png"
+                          width="1050"
+                          height="500"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                      /></picture>
+                    </span>
+                    <span class="alliance-role">Centro articulador</span>
+                    <strong class="alliance-name">Centro de Educación y Liderazgo (CEL)</strong>
+                    <span class="alliance-link"
+                      ><span>cel.education</span
+                      ><svg
+                        class="icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="24"
+                        height="24"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M7 17 17 7M7 7h10v10" /></svg
+                    ></span>
+                  </a>
+                </div>
               </div>
             </section>
             <!-- Video introductorio: se configura en data/programas.mjs con introVideo. -->
