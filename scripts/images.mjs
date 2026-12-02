@@ -17,16 +17,28 @@ async function walk(dir) {
       await walk(file);
       continue;
     }
-    if (!/\.(jpe?g|png)$/i.test(file) || entry.name === 'og-image.jpg') continue;
+    if (!/\.(jpe?g|png|webp)$/i.test(file) || entry.name === 'og-image.jpg') continue;
     const rel = path.relative(source, file).replaceAll(path.sep, '/');
     const stem = rel.replace(/\.[^.]+$/, '').replaceAll('/', '-');
     const metadata = await sharp(file).metadata();
     // Limita el tamaño máximo; nunca agranda una imagen pequeña.
-    const cap = rel === 'logo.png' ? 320 : rel === 'logovacacional.jpg' ? 160 : 1600;
+    const cap =
+      rel === 'logo.png'
+        ? 320
+        : rel === 'logobonito.webp'
+          ? 480
+          : rel === 'logovacacional.jpg'
+            ? 160
+            : 1600;
     const max = Math.min(metadata.width, cap);
     const widths = [
       ...new Set(
-        (rel === 'logo.png' ? [80, 160, 240, max] : [400, 800, 1200, max]).filter((w) => w <= max),
+        (rel === 'logo.png'
+          ? [80, 160, 240, max]
+          : rel === 'logobonito.webp'
+            ? [160, 320, max]
+            : [400, 800, 1200, max]
+        ).filter((w) => w <= max),
       ),
     ].sort((a, b) => a - b);
     // Prepara varios anchos para que cada pantalla descargue solo lo necesario.

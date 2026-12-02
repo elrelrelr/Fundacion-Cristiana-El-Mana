@@ -703,16 +703,20 @@ function programPage(p, canonicalFile = p.file) {
     : p.original
       ? 'Módulos del programa'
       : 'Ejes de estudio';
-  const moduleLabel = fromPdf
-    ? 'Según PDF suministrado'
-    : p.original
-      ? 'Contenido publicado'
-      : 'Contenido orientativo';
-  const moduleIntro = fromPdf
-    ? 'La estructura siguiente resume el PDF suministrado por la fundación. Consulta con admisiones su vigencia, la secuencia definitiva y las condiciones de desarrollo.'
-    : p.original
-      ? 'Conservamos los módulos publicados en el sitio institucional. Consulta con admisiones su vigencia y las condiciones de desarrollo.'
-      : 'Estos ejes ofrecen una introducción al área. Son una propuesta informativa para esta ficha, no un plan de estudios aprobado. La fundación debe confirmar su estructura definitiva.';
+  const moduleLabel = isDiploma
+    ? 'Plan por niveles'
+    : fromPdf
+      ? 'Según PDF suministrado'
+      : p.original
+        ? 'Contenido publicado'
+        : 'Contenido orientativo';
+  const moduleIntro = isDiploma
+    ? 'El programa se organiza en cuatro niveles progresivos que integran fundamentos teóricos, aplicación práctica y proyección profesional. Consulta con admisiones el calendario y las próximas fechas de inicio.'
+    : fromPdf
+      ? 'La estructura siguiente resume el PDF suministrado por la fundación. Consulta con admisiones su vigencia, la secuencia definitiva y las condiciones de desarrollo.'
+      : p.original
+        ? 'Conservamos los módulos publicados en el sitio institucional. Consulta con admisiones su vigencia y las condiciones de desarrollo.'
+        : 'Estos ejes ofrecen una introducción al área. Son una propuesta informativa para esta ficha, no un plan de estudios aprobado. La fundación debe confirmar su estructura definitiva.';
   const competencies = p.competencies
     .map(
       (c) =>
@@ -813,7 +817,8 @@ function programPage(p, canonicalFile = p.file) {
           : ''}<a href="#video">Video introductorio</a><a href="#modulos">Plan de estudio</a
         ><a href="#perfil">Perfil del egresado</a><a href="#salidas">Áreas de aplicación</a
         ><a href="#requisitos">Requisitos</a><a href="#becas">Becas</a
-        ><a href="#comunidad">Comunidad</a><a href="#fuente">Fuente</a>
+        ><a href="#comunidad">Comunidad</a
+        ><a href="#fuente">${isDiploma ? 'Respaldo y asesoría' : 'Fuente'}</a>
       </nav>
       <div class="course-layout">
         <!-- Contenido completo del programa, tomado de data/programas.mjs. -->
@@ -875,7 +880,7 @@ function programPage(p, canonicalFile = p.file) {
                         aria-label="Fundación Cristiana El Maná · UNIMANÁ (abre en una nueva pestaña)"
                       >
                         <span class="alliance-logo-stage">
-                          ${picture('logo.png', '../', {
+                          ${picture('logobonito.webp', '../', {
                             alt: '',
                             cls: 'alliance-logo-unimana',
                             sizes: '(max-width: 600px) 180px, 160px',
@@ -954,7 +959,11 @@ function programPage(p, canonicalFile = p.file) {
                 <h2>Perfil del egresado</h2>
               </div>
               <span class="content-label"
-                >${fromPdf ? 'Basado en el PDF' : 'Perfil orientativo'}</span
+                >${isDiploma
+                  ? 'Proyección profesional'
+                  : fromPdf
+                    ? 'Basado en el PDF'
+                    : 'Perfil orientativo'}</span
               >
             </div>
             <p class="graduate-profile">${escape(p.graduateProfile)}</p>
@@ -968,18 +977,20 @@ function programPage(p, canonicalFile = p.file) {
               <p>${escape(p.scopeNote)}</p>
             </aside>
             <p class="small-note">
-              Las competencias y las posibilidades de aplicación dependen del plan definitivo y de
-              tu formación y habilitación profesional. No se garantizan empleos ni se otorga
-              autorización para ejercer actividades reguladas desde esta ficha.
+              ${isDiploma
+                ? 'Las competencias desarrolladas se integran con tu formación previa y experiencia profesional para ampliar tu impacto en el campo elegido.'
+                : 'Las competencias y las posibilidades de aplicación dependen del plan definitivo y de tu formación y habilitación profesional. No se garantizan empleos ni se otorga autorización para ejercer actividades reguladas desde esta ficha.'}
             </p>
           </section>
           <section class="course-block" id="salidas">
             <span class="eyebrow">CAMPOS DE APLICACIÓN</span>
             <h2>¿Dónde podrías aplicar lo aprendido?</h2>
             <p>
-              ${fromPdf
-                ? 'El PDF plantea los siguientes ámbitos de aplicación. Su ejercicio concreto depende de la titulación, la habilitación y las condiciones institucionales de cada caso.'
-                : 'Estos ámbitos son una orientación editorial acorde con el área de estudio. No constituyen una promesa de empleo ni sustituyen los requisitos legales de cada profesión.'}
+              ${isDiploma
+                ? 'Esta formación te prepara para aportar con criterio ético e interdisciplinario en diversos escenarios laborales y comunitarios, de acuerdo con tu perfil previo y el marco profesional aplicable.'
+                : fromPdf
+                  ? 'El PDF plantea los siguientes ámbitos de aplicación. Su ejercicio concreto depende de la titulación, la habilitación y las condiciones institucionales de cada caso.'
+                  : 'Estos ámbitos son una orientación editorial acorde con el área de estudio. No constituyen una promesa de empleo ni sustituyen los requisitos legales de cada profesión.'}
             </p>
             <div class="career-grid">${careerAreas}</div>
           </section>
@@ -994,9 +1005,9 @@ function programPage(p, canonicalFile = p.file) {
             <aside class="information-note">
               ${icon('shield')}
               <p>
-                Antes de inscribirte, verifica el nombre exacto del programa, la entidad que
-                certifica, el alcance de la certificación, el calendario, las prácticas y los
-                valores. Solicita las condiciones por escrito.
+                ${isDiploma
+                  ? 'Nuestro equipo de admisiones te acompaña en cada paso para confirmar el calendario vigente, las opciones de beca aplicables y los detalles de certificación antes de formalizar tu matrícula.'
+                  : 'Antes de inscribirte, verifica el nombre exacto del programa, la entidad que certifica, el alcance de la certificación, el calendario, las prácticas y los valores. Solicita las condiciones por escrito.'}
               </p>
             </aside>
           </section>
@@ -1050,44 +1061,61 @@ function programPage(p, canonicalFile = p.file) {
             </div>
             <a class="text-link" href="galeria.html">Conoce nuestra experiencia ${icon('arrow')}</a>
           </section>
-          <!-- Fuente y alcance: distingue el PDF suministrado de la redacción orientativa. -->
+          <!-- Fuente y alcance: distingue los diplomados en convenio de la redacción orientativa. -->
           <section class="course-block" id="fuente">
-            <span class="eyebrow">TRANSPARENCIA DE LA INFORMACIÓN</span>
-            <h2>Fuente y alcance</h2>
-            ${fromPdf
+            <span class="eyebrow"
+              >${isDiploma ? 'RESPALDO INSTITUCIONAL' : 'TRANSPARENCIA DE LA INFORMACIÓN'}</span
+            >
+            <h2>${isDiploma ? 'Respaldo académico y asesoría' : 'Fuente y alcance'}</h2>
+            ${isDiploma
               ? /* HTML */ `<p>
-                    La descripción, el perfil, las competencias, las áreas de aplicación y la
-                    estructura curricular de esta ficha se basan en el documento
-                    <strong>cursos de la universidad.pdf</strong>, páginas ${sourcePages},
-                    suministrado para esta actualización. Las cifras de horas y meses son
-                    referenciales y deben confirmarse con admisiones.
+                    Este diplomado se desarrolla en el marco del convenio entre la
+                    <strong>Fundación Cristiana El Maná · UNIMANÁ</strong> y
+                    <strong>Florida Global University</strong>, a través de su
+                    <strong>Centro de Educación y Liderazgo (CEL)</strong>, con acompañamiento
+                    cercano desde la orientación inicial hasta tu certificación.
                   </p>
                   <p class="small-note">
-                    La ficha resume y contextualiza el documento; no reproduce como hechos
-                    verificados sus afirmaciones de aval, acreditación o eficacia. Consulta siempre
-                    las condiciones oficiales vigentes.
+                    Consulta con nuestro equipo de admisiones las fechas de inicio, los requisitos
+                    de ingreso, los beneficios de beca y la información oficial de certificación.
                   </p>
-                  <a
-                    class="text-link"
-                    href="${escape(p.source.url)}"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Consultar el PDF suministrado ${icon('external')}</a
+                  <a class="text-link" href="${apply}"
+                    >Solicitar información y asesoría ${icon('arrow')}</a
                   >`
-              : /* HTML */ `<p>
-                    Este programa no aparece en el PDF suministrado. Su perfil del egresado,
-                    competencias, áreas de aplicación y enfoque son
-                    <strong>redacción editorial orientativa</strong>, elaborada de forma acorde con
-                    el nombre y el área de estudio del catálogo institucional.
-                  </p>
-                  <p class="small-note">
-                    No equivalen a un plan de estudios aprobado ni a una certificación oficial. La
-                    fundación debe validarlos antes de usarlos como información académica
-                    definitiva.
-                  </p>
-                  <a class="text-link" href="inscripcion.html?programa=${p.id}#solicitud"
-                    >Solicitar información oficial ${icon('arrow')}</a
-                  >`}
+              : fromPdf
+                ? /* HTML */ `<p>
+                      La descripción, el perfil, las competencias, las áreas de aplicación y la
+                      estructura curricular de esta ficha se basan en el documento
+                      <strong>cursos de la universidad.pdf</strong>, páginas ${sourcePages},
+                      suministrado para esta actualización. Las cifras de horas y meses son
+                      referenciales y deben confirmarse con admisiones.
+                    </p>
+                    <p class="small-note">
+                      La ficha resume y contextualiza el documento; no reproduce como hechos
+                      verificados sus afirmaciones de aval, acreditación o eficacia. Consulta
+                      siempre las condiciones oficiales vigentes.
+                    </p>
+                    <a
+                      class="text-link"
+                      href="${escape(p.source.url)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Consultar el PDF suministrado ${icon('external')}</a
+                    >`
+                : /* HTML */ `<p>
+                      Este programa no aparece en el PDF suministrado. Su perfil del egresado,
+                      competencias, áreas de aplicación y enfoque son
+                      <strong>redacción editorial orientativa</strong>, elaborada de forma acorde
+                      con el nombre y el área de estudio del catálogo institucional.
+                    </p>
+                    <p class="small-note">
+                      No equivalen a un plan de estudios aprobado ni a una certificación oficial. La
+                      fundación debe validarlos antes de usarlos como información académica
+                      definitiva.
+                    </p>
+                    <a class="text-link" href="inscripcion.html?programa=${p.id}#solicitud"
+                      >Solicitar información oficial ${icon('arrow')}</a
+                    >`}
           </section>
           <!-- Información de la ficha. El título de este bloque indica el tema que puedes editar. -->
           <section class="course-block">

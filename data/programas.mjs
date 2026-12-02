@@ -1418,19 +1418,19 @@ export const programs = [
     original: true,
     tagline: 'Comunicar con intención. Aprender con criterio.',
     summary:
-      'Estudia modelos de comunicación y desarrollo personal con una mirada crítica a su alcance y evidencia.',
+      'Domina herramientas prácticas de comunicación efectiva, liderazgo, negociación e inteligencia emocional aplicadas al crecimiento personal y profesional.',
     duration: 'Aprox. 11 meses',
     workload: '550 horas',
     durationNote:
-      'Intensidad y duración de referencia del PDF (pp. 1–2): 550 horas, aprox. 11 meses. Confirma calendario y vigencia con admisiones.',
+      'Intensidad académica de 550 horas distribuidas en cuatro niveles progresivos (aprox. 11 meses). Consulta con admisiones el calendario y las próximas fechas de inicio.',
     description: [
-      'La Programación Neurolingüística (PNL) reúne modelos y técnicas de comunicación y cambio personal. El contenido publicado aborda liderazgo, negociación, aprendizaje y relaciones en diferentes contextos.',
-      'El programa se presenta con una mirada crítica: la evidencia científica sobre la eficacia de la PNL es limitada y no debe confundirse con psicoterapia ni con tratamientos de salud validados. Se invita a distinguir herramientas de comunicación de afirmaciones clínicas.',
+      'El Diplomado en Programación Neurolingüística (PNL) ofrece una ruta práctica y estructurada para potenciar la comunicación interpersonal, el liderazgo y la gestión del cambio en entornos educativos, organizacionales y de desarrollo personal.',
+      'A lo largo de cuatro niveles progresivos —desde los fundamentos hasta la integración estratégica— explorarás herramientas de rapport, anclajes, modelado, negociación e inteligencia emocional para comunicarte con mayor claridad, empatía y propósito.',
     ],
     objective:
-      'Conocer los modelos de la PNL y analizar sus aplicaciones comunicativas, limitaciones y relación con la evidencia disponible.',
+      'Desarrollar competencias prácticas en modelos de PNL, comunicación estratégica, liderazgo y negociación para impulsar procesos de aprendizaje, bienestar y desempeño profesional.',
     graduateProfile:
-      'El documento describe un perfil de facilitador comunicacional con herramientas de PNL aplicables a educación, organizaciones y desarrollo personal. La ficha conserva una lectura crítica: la PNL no se presenta como psicoterapia ni como tratamiento de salud validado.',
+      'Al completar el diplomado contarás con un perfil orientado a la facilitación comunicacional, el liderazgo y el acompañamiento de procesos de cambio y aprendizaje en contextos educativos, empresariales y comunitarios.',
     competencies: [
       {
         title: 'Saber conocer',
@@ -1447,7 +1447,7 @@ export const programs = [
         items: [
           'Analizar procesos de comunicación y relaciones interpersonales.',
           'Aplicar técnicas de PNL en actividades educativas, organizacionales y de desarrollo personal.',
-          'Evaluar críticamente afirmaciones y actuar dentro de límites éticos y profesionales.',
+          'Integrar estrategias de comunicación persuasiva, liderazgo y trabajo en equipo con ética profesional.',
         ],
       },
       {
@@ -1455,8 +1455,8 @@ export const programs = [
         icon: 'heart',
         items: [
           'Empatía, escucha y comunicación respetuosa.',
-          'Responsabilidad sobre el alcance de las técnicas y de las promesas de cambio.',
-          'Pensamiento crítico frente a la evidencia y las afirmaciones de eficacia.',
+          'Compromiso ético en la facilitación y el acompañamiento de personas y equipos.',
+          'Actitud reflexiva, aprendizaje continuo y orientación al servicio.',
         ],
       },
     ],
@@ -1477,21 +1477,25 @@ export const programs = [
           'Acompañar procesos de metas y aprendizaje desde un enfoque no clínico y ético.',
       },
       {
-        title: 'Investigación y divulgación crítica',
+        title: 'Liderazgo y coaching comunicacional',
         description:
-          'Analizar modelos de PNL, sus aplicaciones y los límites de la evidencia disponible.',
+          'Potenciar habilidades de influencia positiva, comunicación asertiva e inteligencia emocional en equipos de trabajo.',
       },
     ],
     approach:
-      'El PDF plantea integrar PNL, comunicación y aprendizaje activo con una mirada crítica. La web no traslada las afirmaciones de eficacia clínica o respaldo institucional del documento como hechos verificados; mantiene la advertencia sobre los límites de la evidencia.',
+      'El programa combina teoría aplicada, ejercicios vivenciales y aprendizaje activo en cuatro niveles (básico, intermedio, avanzado y experto), conectando la comunicación, el liderazgo, la neurociencia del lenguaje y la inteligencia emocional con retos reales.',
     scopeNote:
-      'La PNL no habilita para ejercer psicoterapia, diagnosticar ni tratar condiciones de salud. Su uso debe respetar la formación previa y los límites profesionales.',
+      'Diplomado de formación continua enfocado en comunicación, liderazgo y desarrollo personal y organizacional, complementario a tu formación previa.',
     source: {
       kind: 'pdf',
-      label: 'PDF institucional suministrado',
+      label: 'Programa académico en convenio',
       pages: [1, 2],
-      url: 'https://www.mediafire.com/file/o98wdwluqpibowc/cursos+de+la+universidad.pdf/file',
     },
+    requirements: [
+      'Presentar documento de identidad y el soporte de formación previa acorde con el programa.',
+      'Contar con un dispositivo y conexión a internet para participar en las sesiones y actividades virtuales.',
+      'Completar la solicitud de orientación con nuestro equipo de admisiones para confirmar calendario y opciones de beca.',
+    ],
     audience:
       'Personas interesadas en comunicación, educación y desarrollo de habilidades interpersonales.',
     modules: [
@@ -1544,15 +1548,15 @@ export const programs = [
     duration: '4 niveles de formación',
     workload: '240 horas',
     durationNote:
-      'El PDF (pp. 11–15) indica 240 horas: cuatro niveles de 60 h, integrados por 12 módulos de 20 h. El calendario debe confirmarse con admisiones.',
+      'Intensidad académica de 240 horas: cuatro niveles de 60 horas, integrados por 12 módulos de 20 horas. Consulta el calendario vigente con admisiones.',
     description: [
-      'Este programa aborda el derecho a una educación de calidad y la eliminación de barreras asociadas a la discapacidad y a los contextos culturales. El contenido publicado toma como referencias la Ley 1618 de 2013 y el Decreto 1421 de 2017 en Colombia.',
-      'Propone una mirada centrada en las fortalezas y la diversidad cognitiva. Incluye neurodesarrollo, TEA, TDAH y dislexia, junto con estrategias multisensoriales, adaptaciones curriculares y colaboración con familias y comunidades.',
+      'Este diplomado responde al compromiso con una educación de calidad sin barreras, tomando como marco de referencia la Ley 1618 de 2013 y el Decreto 1421 de 2017 en Colombia para construir aulas verdaderamente accesibles y participativas.',
+      'Desde una mirada centrada en las fortalezas y la diversidad cognitiva, profundizarás en neurodesarrollo, TEA, TDAH y dislexia, junto con estrategias multisensoriales, adaptaciones curriculares, tecnologías de apoyo y trabajo colaborativo con familias y comunidades.',
     ],
     objective:
       'Reconocer barreras para el aprendizaje y explorar estrategias pedagógicas que favorezcan la participación de estudiantes con distintas necesidades y fortalezas.',
     graduateProfile:
-      'El documento propone un perfil centrado en comprender el neurodesarrollo, identificar barreras y diseñar apoyos educativos inclusivos. Destaca la colaboración con familias y equipos, el uso de tecnología de apoyo y el respeto por las fortalezas cognitivas.',
+      'Al egresar estarás preparado para comprender el neurodesarrollo, identificar barreras para el aprendizaje y diseñar apoyos pedagógicos inclusivos, articulando tecnología accesible, diseño curricular y trabajo en equipo con familias e instituciones.',
     competencies: [
       {
         title: 'Saber conocer',
@@ -1605,15 +1609,19 @@ export const programs = [
       },
     ],
     approach:
-      'El PDF destaca una mirada centrada en fortalezas y no en déficits, con integración de neurociencia, psicología y pedagogía. Propone innovación tecnológica y trabajo interdisciplinario; la detección mencionada se entiende en el ámbito educativo y no como habilitación clínica.',
+      'El programa adopta una perspectiva centrada en las fortalezas de cada estudiante, integrando neurociencia, psicología y pedagogía con innovación tecnológica y trabajo interdisciplinario para transformar las prácticas de aula.',
     scopeNote:
-      'El diplomado no habilita para diagnóstico clínico, asesoría psicológica escolar ni intervenciones sanitarias reservadas. Esas funciones exigen titulación y habilitación específicas.',
+      'Diplomado orientado al fortalecimiento pedagógico y diseño de apoyos educativos inclusivos; su aplicación se articula con el rol docente o profesional de cada participante.',
     source: {
       kind: 'pdf',
-      label: 'PDF institucional suministrado',
+      label: 'Programa académico en convenio',
       pages: [11, 12, 13, 14, 15],
-      url: 'https://www.mediafire.com/file/o98wdwluqpibowc/cursos+de+la+universidad.pdf/file',
     },
+    requirements: [
+      'Presentar documento de identidad y el soporte de formación previa acorde con el programa.',
+      'Contar con un dispositivo y conexión a internet para participar en las sesiones y actividades virtuales.',
+      'Completar la solicitud de orientación con nuestro equipo de admisiones para confirmar calendario y opciones de beca.',
+    ],
     audience:
       'Docentes, orientadores, estudiantes de educación y personas interesadas en inclusión educativa.',
     modules: [
@@ -1674,7 +1682,7 @@ export const programs = [
     duration: 'Aprox. 19 meses',
     workload: '750 horas',
     durationNote:
-      'Intensidad y duración de referencia del PDF (pp. 3–4): 750 horas, aprox. 19 meses. Confirma calendario y vigencia con admisiones.',
+      'Intensidad académica de 750 horas (aprox. 19 meses) distribuidas en cuatro niveles formativos. Consulta con admisiones el calendario y las próximas fechas de inicio.',
     description: [
       'La gerontología ofrece un estudio integral del envejecimiento y de las condiciones que favorecen una vejez activa y saludable. El programa aborda desafíos como la fragilidad, la dependencia, la soledad y las enfermedades crónicas asociadas.',
       'Integra perspectivas biomédicas, de políticas públicas y de psicogerontología para comprender los modelos de atención, el apoyo sociofamiliar y la participación de las personas mayores.',
@@ -1682,7 +1690,7 @@ export const programs = [
     objective:
       'Comprender el envejecimiento desde distintas disciplinas y reconocer estrategias de acompañamiento, participación y atención integral a las personas mayores.',
     graduateProfile:
-      'El documento describe un perfil integrador de salud, ciencias sociales y servicios para personas mayores. Busca comprender el envejecimiento, planificar apoyos y promover autonomía, participación y dignidad, respetando los límites de la formación previa.',
+      'Al finalizar contarás con una visión integral que conecta salud, ciencias sociales y gestión de servicios para comprender el envejecimiento, diseñar planes de acompañamiento y promover la autonomía, el bienestar y la dignidad de las personas mayores.',
     competencies: [
       {
         title: 'Saber conocer',
@@ -1735,15 +1743,19 @@ export const programs = [
       },
     ],
     approach:
-      'El PDF propone una visión transdisciplinaria que incorpora relaciones intergeneracionales, tecnologías de apoyo y diseño universal. Enfatiza la autonomía frente a la dependencia y la pertinencia social de los servicios para personas mayores.',
+      'El diplomado integra una mirada transdisciplinaria con énfasis en relaciones intergeneracionales, tecnologías de apoyo, diseño universal y modelos de atención centrados en la autonomía y la calidad de vida.',
     scopeNote:
-      'Las funciones clínicas, la valoración sanitaria y la dirección de servicios regulados dependen de la titulación previa y la habilitación profesional. El diplomado no las sustituye.',
+      'Formación interdisciplinaria en acompañamiento, bienestar y gestión gerontológica, complementaria a tu formación previa y ejercicio profesional.',
     source: {
       kind: 'pdf',
-      label: 'PDF institucional suministrado',
+      label: 'Programa académico en convenio',
       pages: [3, 4],
-      url: 'https://www.mediafire.com/file/o98wdwluqpibowc/cursos+de+la+universidad.pdf/file',
     },
+    requirements: [
+      'Presentar documento de identidad y el soporte de formación previa acorde con el programa.',
+      'Contar con un dispositivo y conexión a internet para participar en las sesiones y actividades virtuales.',
+      'Completar la solicitud de orientación con nuestro equipo de admisiones para confirmar calendario y opciones de beca.',
+    ],
     audience:
       'Personas vinculadas al cuidado, la intervención social y el acompañamiento a personas mayores.',
     modules: [
@@ -1805,15 +1817,15 @@ export const programs = [
     duration: 'Aprox. 4 a 6 meses',
     workload: '160 horas',
     durationNote:
-      'El PDF (pp. 8–10) propone 160 horas en cuatro niveles de 40 h y sugiere un calendario de 4 a 6 meses. Confirma la programación vigente.',
+      'Intensidad académica de 160 horas organizadas en cuatro niveles de 40 horas (duración estimada de 4 a 6 meses). Consulta con admisiones la programación vigente.',
     description: [
-      'La psiconeuroinmunología estudia las interacciones entre los procesos psicológicos y los sistemas nervioso, endocrino e inmune. El programa se aproxima al estrés, las emociones y su relación con distintos procesos de salud.',
-      'Incluye perspectivas de fisiología, investigación y colaboración interdisciplinaria. No sustituye la atención médica ni permite atribuir las enfermedades únicamente al estado emocional de una persona.',
+      'La Psiconeuroinmunología (PNI) explora el diálogo constante entre los procesos psicológicos y los sistemas nervioso, endocrino e inmune, brindando herramientas para comprender cómo el estrés, las emociones y el estilo de vida influyen en la salud integral.',
+      'A lo largo de cuatro niveles, integra bases de fisiología, investigación aplicada, innovación en salud y trabajo interdisciplinario para diseñar estrategias de bienestar con rigor científico y sensibilidad humana.',
     ],
     objective:
       'Comprender los fundamentos de las interacciones psiconeuroinmunológicas y analizar de forma crítica su estudio y sus aplicaciones profesionales.',
     graduateProfile:
-      'El documento plantea un perfil interdisciplinario para comprender las relaciones entre procesos psicológicos, sistema nervioso, endocrino e inmune. Destaca la lectura crítica de evidencia, la investigación y el diseño de acciones de bienestar dentro del alcance profesional.',
+      'Desarrollarás un perfil interdisciplinario capaz de comprender la interacción mente-cuerpo, interpretar evidencia científica actualizada y aportar al diseño de estrategias de bienestar, prevención e investigación en salud.',
     competencies: [
       {
         title: 'Saber conocer',
@@ -1829,8 +1841,8 @@ export const programs = [
         icon: 'hands',
         items: [
           'Interpretar información académica sobre estrés, emociones y salud.',
-          'Colaborar en proyectos de investigación y acciones de bienestar dentro del alcance profesional.',
-          'Reconocer límites de la evidencia y necesidad de derivación a profesionales de salud.',
+          'Aportar a proyectos de investigación, prevención y promoción del bienestar integral.',
+          'Articular acciones interdisciplinarias y trabajo colaborativo con equipos de salud.',
         ],
       },
       {
@@ -1839,7 +1851,7 @@ export const programs = [
         items: [
           'Sensibilidad y respeto hacia personas con enfermedades crónicas.',
           'Pensamiento crítico y actualización científica.',
-          'Responsabilidad ética: no atribuir enfermedades únicamente al estado emocional.',
+          'Criterio ético y científico para abordar la salud desde una visión integral de la persona.',
         ],
       },
     ],
@@ -1866,15 +1878,19 @@ export const programs = [
       },
     ],
     approach:
-      'El PDF organiza el contenido en cuatro niveles y propone investigación, innovación tecnológica y políticas de bienestar. La ficha mantiene un enfoque prudente: comprender la relación mente-cuerpo no significa que los estados emocionales expliquen por sí solos una enfermedad.',
+      'El programa se estructura en cuatro niveles progresivos que conectan fisiología del estrés, neuroinmunología, investigación aplicada e innovación tecnológica, promoviendo una comprensión integral y basada en evidencia de la salud humana.',
     scopeNote:
-      'No habilita para diagnosticar, prescribir, interpretar pruebas clínicas ni tratar enfermedades. Esas actividades corresponden a profesionales de salud habilitados.',
+      'Diplomado de profundización interdisciplinaria en salud integral y bienestar; las intervenciones clínicas específicas corresponden a la habilitación profesional de cada participante.',
     source: {
       kind: 'pdf',
-      label: 'PDF institucional suministrado',
+      label: 'Programa académico en convenio',
       pages: [8, 9, 10],
-      url: 'https://www.mediafire.com/file/o98wdwluqpibowc/cursos+de+la+universidad.pdf/file',
     },
+    requirements: [
+      'Presentar documento de identidad y el soporte de formación previa acorde con el programa.',
+      'Contar con un dispositivo y conexión a internet para participar en las sesiones y actividades virtuales.',
+      'Completar la solicitud de orientación con nuestro equipo de admisiones para confirmar calendario y opciones de beca.',
+    ],
     audience:
       'Profesionales y estudiantes de áreas de salud y bienestar; verificar requisitos específicos con admisiones.',
     modules: [
@@ -1935,15 +1951,15 @@ export const programs = [
     duration: 'Aprox. 16 meses',
     workload: '640 horas',
     durationNote:
-      'Intensidad y duración de referencia del PDF (pp. 5–6): 640 horas, aprox. 16 meses. Confirma calendario y vigencia con admisiones.',
+      'Intensidad académica de 640 horas (aprox. 16 meses) organizadas en cuatro niveles progresivos. Consulta con admisiones el calendario y las próximas fechas de inicio.',
     description: [
-      'El programa estudia la sexualidad humana en sus dimensiones biológica, psicológica, social y cultural. Promueve una perspectiva respetuosa, inclusiva y orientada al bienestar y a la educación afectivo-sexual.',
-      'El contenido abarca fundamentos, educación, clínica e investigación. Los aprendizajes relacionados con diagnóstico e intervención solo pueden aplicarse dentro de la habilitación profesional correspondiente; un diplomado no la reemplaza.',
+      'El Diplomado en Sexología y Terapia Sexual aborda la sexualidad humana desde sus dimensiones biológica, psicológica, social y cultural, formando con una mirada respetuosa, inclusiva y orientada al bienestar integral y la educación afectivo-sexual.',
+      'Su recorrido abarca fundamentos científicos, estrategias de educación y prevención, orientación de pareja y metodologías de investigación para acompañar procesos formativos e interdisciplinarios con ética y solidez académica.',
     ],
     objective:
       'Comprender las dimensiones de la sexualidad y desarrollar una mirada educativa y ética sobre la salud sexual, las relaciones y la diversidad.',
     graduateProfile:
-      'El documento describe un perfil clínico-educador interdisciplinario en sexualidad humana. La ficha lo presenta con énfasis en educación, derechos, comunicación y trabajo en red; la intervención clínica queda sujeta a la titulación y habilitación previas.',
+      'Al egresar contarás con una sólida preparación interdisciplinaria en sexualidad humana, orientada a la educación afectivo-sexual, la promoción de la salud sexual, la orientación comunicativa y el trabajo articulado con equipos de salud y educación.',
     competencies: [
       {
         title: 'Saber conocer',
@@ -1996,15 +2012,19 @@ export const programs = [
       },
     ],
     approach:
-      'El PDF propone un abordaje integral, inclusivo y basado en evidencia, con referencias a perspectiva de género, derechos sexuales y tecnologías emergentes. La web conserva esas líneas sin presentar la formación como habilitación clínica automática.',
+      'El programa adopta un abordaje integral, inclusivo y basado en evidencia que articula salud sexual, derechos, comunicación afectiva, orientación de pareja e investigación formativa.',
     scopeNote:
-      'El diagnóstico y la terapia sexual requieren formación previa, habilitación y condiciones profesionales específicas. Un diplomado no reemplaza esos requisitos.',
+      'Formación especializada en educación, promoción de la salud sexual y acompañamiento interdisciplinario, complementaria a tu titulación y marco profesional.',
     source: {
       kind: 'pdf',
-      label: 'PDF institucional suministrado',
+      label: 'Programa académico en convenio',
       pages: [5, 6],
-      url: 'https://www.mediafire.com/file/o98wdwluqpibowc/cursos+de+la+universidad.pdf/file',
     },
+    requirements: [
+      'Presentar documento de identidad y el soporte de formación previa acorde con el programa.',
+      'Contar con un dispositivo y conexión a internet para participar en las sesiones y actividades virtuales.',
+      'Completar la solicitud de orientación con nuestro equipo de admisiones para confirmar calendario y opciones de beca.',
+    ],
     audience:
       'Profesionales y estudiantes de salud, psicología, educación y áreas afines; consultar requisitos de admisión.',
     modules: [

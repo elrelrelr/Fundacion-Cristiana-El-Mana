@@ -259,7 +259,11 @@ await test('Programa: módulos, requisitos, video introductorio y enlace de insc
   assert.equal(await page.locator('#perfil .competency-card').count(), 3);
   assert.equal(await page.locator('#salidas .career-card').count(), 4);
   assert.match(await page.locator('#perfil').innerText(), /Perfil del egresado/);
-  assert.match(await page.locator('#fuente').innerText(), /cursos de la universidad\.pdf/);
+  assert.match(await page.locator('#fuente').innerText(), /Florida Global University/);
+  assert.doesNotMatch(
+    await page.locator('main').innerText(),
+    /PDF suministrado|cursos de la universidad\.pdf|evidencia científica sobre la eficacia de la PNL es limitada/i,
+  );
   assert.equal(await page.locator('#video').count(), 1);
   assert.equal(await page.locator('#video .video-placeholder').count(), 1);
   assert.equal(await page.locator('#video iframe').count(), 0);
@@ -296,6 +300,16 @@ await test('Diplomados: sección de convenio antes del video con logos y enlaces
     assert.equal(await celLink.count(), 1, diploma.file);
     assert.equal(await fguLink.getAttribute('target'), '_blank');
     assert.equal(await celLink.getAttribute('target'), '_blank');
+    assert.match(
+      await convenio.locator('.alliance-logo-unimana img').getAttribute('src'),
+      /logobonito\.webp$/,
+      diploma.file,
+    );
+    assert.doesNotMatch(
+      await page.locator('main').innerText(),
+      /PDF suministrado|Basado en el PDF|cursos de la universidad\.pdf|El PDF /i,
+      diploma.file,
+    );
   }
   await go('vistas/pedagogia.html');
   assert.equal(await page.locator('#convenio').count(), 0);

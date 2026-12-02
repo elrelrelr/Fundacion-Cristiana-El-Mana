@@ -3633,7 +3633,7 @@ textarea {
   overflow: hidden;
 }
 [data-theme='dark'] .alliance-logo-stage {
-  background: #f5f8fd;
+  background: #ffffff;
   border-color: #30435c;
   box-shadow: 0 6px 18px #00000033;
 }
@@ -3652,7 +3652,7 @@ textarea {
   transition: transform 0.25s ease;
 }
 .alliance-logo-unimana img {
-  max-height: 92px;
+  max-height: 88px;
 }
 .alliance-logo-fgu img {
   max-height: 110px;

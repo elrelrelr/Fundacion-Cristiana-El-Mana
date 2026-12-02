@@ -96,7 +96,7 @@ window.UNIMANA_SEARCH = [
     title: 'Programación Neurolingüística (PNL)',
     label: 'Diplomados',
     description:
-      'Estudia modelos de comunicación y desarrollo personal con una mirada crítica a su alcance y evidencia. Perfil del egresado, competencias y áreas de aplicación.',
+      'Domina herramientas prácticas de comunicación efectiva, liderazgo, negociación e inteligencia emocional aplicadas al crecimiento personal y profesional. Perfil del egresado, competencias y áreas de aplicación.',
     url: 'vistas/PNL.html',
   },
   {

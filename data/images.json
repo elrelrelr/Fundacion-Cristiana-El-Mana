@@ -819,6 +819,25 @@
     ],
     "src": "assets/optimized/logo-320.webp"
   },
+  "logobonito.webp": {
+    "width": 1200,
+    "height": 896,
+    "variants": [
+      {
+        "width": 160,
+        "src": "assets/optimized/logobonito-160.webp"
+      },
+      {
+        "width": 320,
+        "src": "assets/optimized/logobonito-320.webp"
+      },
+      {
+        "width": 480,
+        "src": "assets/optimized/logobonito-480.webp"
+      }
+    ],
+    "src": "assets/optimized/logobonito-480.webp"
+  },
   "logovacacional.jpg": {
     "width": 1254,
     "height": 1254,
