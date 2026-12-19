@@ -1,7 +1,7 @@
 {
   "environment": "Chromium / Playwright",
   "url": "http://127.0.0.1:3000",
-  "testDate": "2026-12-02",
+  "testDate": "2026-12-17",
   "tests": [
     {
       "name": "Todos los HTML: cargan, un H1, sin desbordamiento a 1440 / 390 / 320 px",
@@ -49,6 +49,10 @@
     },
     {
       "name": "Diplomados: sección de convenio antes del video con logos y enlaces en nueva pestaña",
+      "passed": true
+    },
+    {
+      "name": "Psicología Clínica y ranura individual de YouTube en los 18 programas",
       "passed": true
     },
     {

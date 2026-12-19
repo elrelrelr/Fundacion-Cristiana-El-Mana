@@ -162,7 +162,7 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
                       <path d="m2 9 10-5 10 5-10 5L2 9Zm4 3v5c4 3 8 3 12 0v-5m4-3v8" /></svg
                     >Profesionales y técnicos
                   </p>
-                  <a href="../vistas/psicologia.html">Psicología</a
+                  <a href="../vistas/psicologia.html">Psicología Clínica</a
                   ><a href="../vistas/pedagogia.html">Licenciatura en Pedagogía</a
                   ><a href="../vistas/teologia.html">Licenciatura en Teología</a
                   ><a href="../vistas/enfermeria.html">Técnica en Enfermería</a
@@ -453,7 +453,7 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
                   <path d="m6 9 6 6 6-6" />
                 </svg>
               </summary>
-              <a href="../vistas/psicologia.html">Psicología</a
+              <a href="../vistas/psicologia.html">Psicología Clínica</a
               ><a href="../vistas/pedagogia.html">Licenciatura en Pedagogía</a
               ><a href="../vistas/teologia.html">Licenciatura en Teología</a
               ><a href="../vistas/enfermeria.html">Técnica en Enfermería</a
@@ -996,8 +996,15 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
               </aside>
             </section>
 
-            <!-- Video introductorio: se configura en data/programas.mjs con introVideo. -->
-            <section class="course-block" id="video">
+            <!-- Video introductorio de Técnica en Veterinaria.
+               Para publicar el video de este programa sin reconstruir el sitio: pega su enlace de YouTube dentro de data-video="" abajo.
+               Si prefieres regenerar todo con npm run build, pégalo en el campo introVideo de "veterinaria" en data/programas.mjs. -->
+            <section
+              class="course-block"
+              id="video"
+              data-video="https://youtu.be/5vwyRjUgpB0"
+              data-video-title="Video introductorio de Técnica en Veterinaria"
+            >
               <span class="eyebrow">CONOCE EL PROGRAMA</span>
               <h2>Video introductorio</h2>
               <!-- AVISO DE VIDEO. El espacio queda listo para publicar el video introductorio. -->
@@ -2124,7 +2131,7 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
               class="program-card tone-blue"
               data-program-card
               data-category="profesionales"
-              data-search="Psicología Explora la percepción, la memoria y el lenguaje en nuestro curso especializado en Psicología Cognitiva."
+              data-search="Psicología Clínica Explora la evaluación psicológica, el bienestar emocional y los fundamentos de la intervención en Psicología Clínica."
             >
               <div class="program-card-top">
                 <span class="program-icon"
@@ -2147,10 +2154,10 @@ Guía sencilla: docs/GUIA-EDICION.md. Este HTML ya funciona sin un servidor de p
                     /></svg></span
                 ><span class="program-kind">Psicología</span>
               </div>
-              <h3><a href="../vistas/psicologia.html">Psicología</a></h3>
+              <h3><a href="../vistas/psicologia.html">Psicología Clínica</a></h3>
               <p>
-                Explora la percepción, la memoria y el lenguaje en nuestro curso especializado en
-                Psicología Cognitiva.
+                Explora la evaluación psicológica, el bienestar emocional y los fundamentos de la
+                intervención en Psicología Clínica.
               </p>
               <div class="program-modality">
                 <svg

@@ -66,7 +66,7 @@ La interfaz dice expresamente **«Aún no se ha enviado»**. No hay `fetch` de d
 
 Los módulos y duraciones que existían se conservaron. Las nuevas fichas incluyen descripciones, objetivos, ejes de estudio, perfil, requisitos orientativos y becas, pero **no inventan duración, costos, fechas de inicio, acreditaciones ni títulos habilitantes**. Lo que falta se señala como pendiente de confirmación con admisiones.
 
-La ficha original `psicologia.html` realmente describía un **curso especializado en Psicología Cognitiva**, no el plan de una carrera completa. Se conserva ese contenido y se aclara la diferencia. `psicologia-cognitiva.html` es un alias con canonical a la URL original.
+La ficha `psicologia.html` presenta el programa de **Psicología Clínica**. `psicologia-clinica.html` es un alias con canonical a la URL original (`vistas/psicologia.html`).
 
 Consulta [la revisión del contenido](docs/CONTENIDO.md) antes de publicar.
 

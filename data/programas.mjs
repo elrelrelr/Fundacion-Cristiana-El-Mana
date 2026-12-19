@@ -33,125 +33,117 @@ export const programs = [
   {
     id: 'psicologia',
     file: 'psicologia.html',
-    name: 'Psicología',
-    title: 'Psicología Cognitiva',
+    name: 'Psicología Clínica',
+    title: 'Psicología Clínica',
     category: 'profesionales',
     icon: 'brain',
     tone: 'blue',
-    tagline: 'Comprender la mente. Conectar con las personas.',
+    tagline: 'Comprender el bienestar humano. Acompañar con rigor y ética.',
     summary:
-      'Explora la percepción, la memoria y el lenguaje en nuestro curso especializado en Psicología Cognitiva.',
+      'Explora la evaluación psicológica, el bienestar emocional y los fundamentos de la intervención en Psicología Clínica.',
     original: true,
-    duration: pending,
-    workload: '8 horas de contenidos introductorios*',
-    durationNote:
-      '*Suma de los cuatro módulos publicados. No corresponde a la duración total del programa, que debe confirmar admisiones.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
-      'El Curso Especializado en Psicología Cognitiva propone un recorrido por los procesos mentales humanos, desde sus fundamentos históricos hasta sus aplicaciones contemporáneas. Integra conocimientos teóricos y actividades de análisis para comprender cómo percibimos, recordamos, aprendemos y nos comunicamos.',
-      'Con un enfoque práctico, el contenido invita a relacionar los conceptos con situaciones educativas, sociales y de la vida cotidiana, siempre desde el respeto por las personas y la responsabilidad ética.',
+      'El programa de Psicología Clínica ofrece una formación integral centrada en la comprensión de la salud mental, el bienestar emocional y los procesos de evaluación e intervención psicológica. Integra fundamentos teóricos, análisis de casos y criterios metodológicos para abordar las necesidades de las personas en distintos momentos del ciclo vital.',
+      'Con un enfoque humano y ético, promueve la observación rigurosa, la escucha activa y el trabajo interdisciplinario orientado a la prevención, la promoción del bienestar y el acompañamiento responsable en contextos comunitarios y de salud.',
     ],
     objective:
-      'Comprender los fundamentos de los procesos cognitivos y desarrollar herramientas de análisis de la percepción, la atención, la memoria y el lenguaje.',
+      'Desarrollar competencias conceptuales y metodológicas en Psicología Clínica para comprender la salud mental, analizar factores psicológicos y diseñar estrategias de evaluación y acompañamiento ético.',
     graduateProfile:
-      'Al finalizar el curso, el participante podrá comprender y analizar situaciones de aprendizaje, comunicación y conducta desde los procesos cognitivos. Este perfil corresponde a un curso especializado y no equivale al de una carrera profesional de Psicología.',
+      'Al finalizar la formación, el estudiante contará con bases sólidas en salud mental, entrevista y evaluación psicológica, psicopatología y modelos de intervención clínica, orientadas al acompañamiento responsable, la prevención y el trabajo colaborativo con equipos interdisciplinarios.',
     competencies: [
       {
         title: 'Saber conocer',
         icon: 'book',
         items: [
-          'Modelos fundamentales de la cognición humana.',
-          'Procesos de percepción, atención, memoria y lenguaje.',
-          'Bases neurológicas de la comunicación y el aprendizaje.',
+          'Fundamentos históricos, teóricos y éticos de la psicología clínica.',
+          'Principios de psicopatología, entrevista clínica y evaluación psicológica.',
+          'Modelos contemporáneos de psicoterapia, prevención y promoción de la salud mental.',
         ],
       },
       {
         title: 'Saber hacer',
         icon: 'hands',
         items: [
-          'Analizar situaciones educativas y cotidianas desde una perspectiva cognitiva.',
-          'Relacionar conceptos de memoria, atención y lenguaje con ejemplos prácticos.',
-          'Leer y discutir información académica reconociendo los límites de la propia formación.',
+          'Estructurar entrevistas iniciales, observación clínica y formulación de hipótesis de caso.',
+          'Identificar factores protectores y de riesgo en el bienestar emocional de personas y familias.',
+          'Articular estrategias de acompañamiento, orientación y remisión interdisciplinaria.',
         ],
       },
       {
         title: 'Saber ser',
         icon: 'heart',
         items: [
-          'Rigor y curiosidad intelectual.',
-          'Respeto por la diversidad de trayectorias y formas de aprender.',
-          'Responsabilidad ética sobre el alcance de los conocimientos adquiridos.',
+          'Empatía, escucha activa y respeto profundo por la dignidad de cada persona.',
+          'Confidencialidad, rigor profesional y responsabilidad ética en el ejercicio.',
+          'Compromiso con el cuidado de la salud mental y el aprendizaje continuo.',
         ],
       },
     ],
     careerAreas: [
       {
-        title: 'Apoyo a proyectos educativos',
+        title: 'Atención e intervención clínica',
         description:
-          'Colaborar en el análisis de necesidades de aprendizaje y en la revisión de materiales educativos.',
+          'Participar en procesos de evaluación, orientación y acompañamiento psicológico dentro del marco profesional habilitado.',
       },
       {
-        title: 'Divulgación y contenidos',
+        title: 'Promoción de la salud mental',
         description:
-          'Preparar recursos introductorios sobre cognición, comunicación y aprendizaje con lenguaje claro.',
+          'Diseñar e impulsar programas de prevención, psicoeducación y bienestar emocional en comunidades e instituciones.',
       },
       {
-        title: 'Investigación formativa',
+        title: 'Equipos interdisciplinarios de salud',
         description:
-          'Participar como apoyo en lecturas, revisión de fuentes y actividades académicas supervisadas.',
+          'Colaborar junto a profesionales de medicina, trabajo social y educación en el abordaje integral de las personas.',
       },
       {
-        title: 'Desarrollo personal y profesional',
+        title: 'Investigación y formación clínica',
         description:
-          'Aplicar herramientas de análisis cognitivo a la propia organización del estudio y la comunicación.',
+          'Contribuir en estudios sobre bienestar psicológico, análisis de casos y actualización de prácticas basadas en evidencia.',
       },
     ],
     approach:
-      'El curso conecta los fundamentos históricos de la psicología cognitiva con aplicaciones contemporáneas en educación y comunicación. Su alcance es introductorio y especializado: no sustituye un plan de estudios profesional ni habilita para la práctica clínica.',
+      'El programa articula los fundamentos científicos de la psicología clínica con una mirada centrada en la persona, integrando evaluación, formulación clínica, prevención y criterios éticos acordes con las necesidades actuales en salud mental.',
     scopeNote:
-      'Curso especializado. No habilita por sí mismo para el ejercicio profesional de la psicología, la evaluación clínica ni la psicoterapia.',
+      'El alcance formativo, la denominación final del título y las condiciones para el ejercicio profesional clínico deben confirmarse con admisiones conforme a la normativa vigente.',
     source: {
       kind: 'editorial',
       label: 'Redacción orientativa',
-      note: 'Programa no incluido en el PDF suministrado.',
+      note: 'Programa de Psicología Clínica del catálogo institucional.',
     },
     audience:
-      'Personas interesadas en la psicología, estudiantes y profesionales que deseen aproximarse al estudio de la cognición.',
+      'Personas con vocación de servicio interesadas en la salud mental, la psicología clínica y el acompañamiento humano.',
     requirements: [
       'Consultar con admisiones el nivel de formación previo requerido.',
       'Contar con acceso a internet y un dispositivo para las actividades virtuales.',
-      'Disponer de tiempo para la lectura, el estudio autónomo y las actividades propuestas.',
+      'Disponer de tiempo para la lectura, el estudio autónomo y el análisis de casos.',
     ],
-    notice:
-      'El enlace «Psicología» del catálogo original presenta este curso especializado en Psicología Cognitiva. Consulta la denominación, el alcance y la certificación antes de inscribirte; esta ficha no equivale a la oferta de un título profesional.',
     modules: [
       module(
-        'Introducción',
-        'Fundamentos y perspectivas históricas',
+        'Fundamentos de la psicología clínica',
+        'Bases conceptuales y éticas del quehacer clínico',
         [
-          'Conceptos fundamentales',
-          'Historia de la psicología cognitiva',
-          'Estructura cognitiva humana',
+          'Historia y enfoques de la psicología clínica',
+          'Salud mental y ciclo vital',
+          'Ética, confidencialidad y relación terapéutica',
         ],
-        '4 lecciones · 1,5 h',
       ),
-      module(
-        'Percepción',
-        'El proceso perceptual humano',
-        ['Procesos bottom-up y top-down', 'Atención selectiva', 'Constancia perceptual'],
-        '5 lecciones · 2 h',
-      ),
-      module(
-        'Memoria',
-        'Tipos, funciones y procesos',
-        ['Memoria sensorial', 'Memoria de trabajo', 'Memoria a largo plazo'],
-        '6 lecciones · 2,5 h',
-      ),
-      module(
-        'Lenguaje',
-        'Adquisición y uso del lenguaje',
-        ['Bases neurológicas', 'Desarrollo del lenguaje', 'Comunicación efectiva'],
-        '5 lecciones · 2 h',
-      ),
+      module('Evaluación y diagnóstico clínico', 'Herramientas para comprender cada caso', [
+        'Entrevista clínica y observación conductual',
+        'Historia clínica y formulación de caso',
+        'Fundamentos de psicopatología',
+      ]),
+      module('Modelos de intervención', 'Estrategias orientadas al bienestar emocional', [
+        'Enfoques psicoterapéuticos contemporáneos',
+        'Intervención en crisis y primeros auxilios psicológicos',
+        'Acompañamiento individual y familiar',
+      ]),
+      module('Prevención y práctica profesional', 'Proyección comunitaria e interdisciplinaria', [
+        'Promoción de la salud mental y prevención',
+        'Trabajo en equipos interdisciplinarios',
+        'Lectura crítica e investigación en clínica',
+      ]),
     ],
   },
   // Ficha: pedagogia. Se publica en vistas/pedagogia.html.
@@ -165,6 +157,8 @@ export const programs = [
     tagline: 'Enseñar también es transformar vidas.',
     summary:
       'Acércate al aprendizaje, la didáctica y la construcción de entornos educativos más humanos e inclusivos.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La pedagogía reflexiona sobre cómo aprendemos y sobre el papel de la educación en la comunidad. Esta ficha introduce áreas de estudio relacionadas con el desarrollo humano, la planeación de experiencias de aprendizaje y la práctica educativa.',
       'El enfoque propuesto conecta la reflexión con el contexto: reconocer las necesidades de los estudiantes, acompañar sus procesos y construir ambientes de participación y respeto.',
@@ -269,6 +263,8 @@ export const programs = [
     tagline: 'Conocimiento, fe y vocación de servicio.',
     summary:
       'Profundiza en la reflexión bíblica, el pensamiento cristiano y el servicio responsable a la comunidad.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'El estudio de la teología invita a conocer las Escrituras en su contexto, dialogar con la historia del pensamiento cristiano y reflexionar sobre la relación entre la fe y la vida cotidiana.',
       'La formación se orienta al discernimiento, el liderazgo con valores y el acompañamiento respetuoso de las comunidades, en coherencia con la identidad cristiana de la fundación.',
@@ -374,6 +370,8 @@ export const programs = [
     tagline: 'Cuidar con conocimiento y sensibilidad.',
     summary:
       'Conoce los fundamentos del cuidado, la promoción de la salud y el apoyo a los equipos de atención.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'El cuidado de la salud exige preparación, sensibilidad y responsabilidad. Esta ficha presenta ejes introductorios relacionados con el bienestar, la bioseguridad y el apoyo a la atención de las personas.',
       'La formación práctica en salud debe desarrollarse en escenarios autorizados, bajo supervisión y dentro de las competencias permitidas. Consulta las condiciones del programa antes de iniciar cualquier proceso de matrícula.',
@@ -481,6 +479,8 @@ export const programs = [
     tagline: 'Una vocación que cuida todas las vidas.',
     summary:
       'Explora el bienestar animal, la prevención y el apoyo responsable en entornos de cuidado veterinario.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'El bienestar animal requiere observación, manejo respetuoso y trabajo en equipo. Esta ficha organiza áreas de estudio sobre cuidados básicos, prevención y apoyo a los profesionales de medicina veterinaria.',
       'El abordaje de procedimientos y prácticas debe ajustarse a la normativa, las condiciones del programa y la supervisión de profesionales habilitados. No sustituye una formación profesional en medicina veterinaria.',
@@ -587,6 +587,8 @@ export const programs = [
     tagline: 'Entender el aprendizaje para acompañarlo mejor.',
     summary:
       'Relaciona los procesos cognitivos y el desarrollo con los desafíos cotidianos de la educación.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La neuropsicología de la educación estudia la relación entre los procesos cognitivos y el aprendizaje. Esta propuesta temática se acerca a la atención, la memoria, el lenguaje y las funciones ejecutivas en contextos educativos.',
       'Se propone una mirada interdisciplinaria, cuidadosa con la evidencia científica y alejada de explicaciones simplistas sobre el cerebro. El propósito es enriquecer la comprensión de los procesos de aprendizaje.',
@@ -691,6 +693,8 @@ export const programs = [
     tagline: 'Dignidad humana en contextos de transformación.',
     summary:
       'Una mirada psicológica y ética a la convivencia, la salud mental y la reintegración social.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La psicología penitenciaria analiza los procesos psicosociales presentes en contextos de privación de libertad. Esta ficha se centra en la dignidad humana, la convivencia y los retos de la reintegración social.',
       'Los contenidos orientativos promueven una comprensión contextual de las personas y las instituciones, con atención a los derechos humanos y a los límites éticos del ejercicio profesional.',
@@ -795,6 +799,8 @@ export const programs = [
     tagline: 'Donde la comprensión humana dialoga con la justicia.',
     summary:
       'Conoce la relación entre el comportamiento, los derechos y los contextos de actuación de la justicia.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La psicología jurídica explora la relación entre el comportamiento humano y el derecho. Esta ficha reúne ejes de estudio sobre testimonio, victimología, toma de decisiones y responsabilidad profesional.',
       'El trabajo en ámbitos judiciales exige rigor metodológico, imparcialidad y respeto por los derechos de las personas. Las actividades periciales requieren formación y habilitación específicas.',
@@ -899,6 +905,8 @@ export const programs = [
     tagline: 'Bienestar, respeto y una mirada integral.',
     summary:
       'Profundiza en la sexualidad humana desde la educación, los derechos y el trabajo interdisciplinario.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La sexología aborda la sexualidad en sus dimensiones biológicas, psicológicas, sociales y culturales. Los ejes propuestos promueven una comprensión respetuosa de la diversidad, el consentimiento y el bienestar.',
       'La atención terapéutica debe ser realizada por profesionales habilitados. La ficha no ofrece asesoría clínica ni acredita por sí misma para el diagnóstico o tratamiento.',
@@ -1003,6 +1011,8 @@ export const programs = [
     tagline: 'Acompañar el bienestar en cada etapa de la vida.',
     summary:
       'Explora los factores nutricionales, sociales y de cuidado relacionados con el envejecimiento.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La alimentación en la vejez está relacionada con cambios fisiológicos, condiciones de salud y factores sociales. Esta ficha propone una aproximación interdisciplinaria al bienestar nutricional de las personas mayores.',
       'Se enfatizan el trato digno, la prevención y la colaboración con profesionales de nutrición y salud. No se promueven dietas ni prescripciones individuales desde esta página.',
@@ -1107,6 +1117,8 @@ export const programs = [
     tagline: 'Repensar la educación. Abrir nuevos caminos.',
     summary:
       'Una aproximación a la investigación, la innovación pedagógica y el liderazgo educativo.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La reflexión avanzada sobre educación permite examinar las prácticas, los contextos y las políticas que orientan el aprendizaje. Esta ficha presenta ejes temáticos de investigación, currículo e innovación.',
       'El programa aparece en el catálogo institucional original. La estructura académica definitiva, la institución que certifica, los requisitos y las condiciones de titulación deben consultarse directamente con admisiones.',
@@ -1210,6 +1222,8 @@ export const programs = [
     tagline: 'Profundizar en la fe, dialogar con el presente.',
     summary:
       'Investiga el pensamiento teológico y su relación con los desafíos de la comunidad contemporánea.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La investigación teológica invita a profundizar en las fuentes de la tradición cristiana y a dialogar con las preguntas del presente. Los ejes propuestos relacionan interpretación, pensamiento y servicio.',
       'Se presenta una orientación temática del programa anunciado en el catálogo. Consulta el plan definitivo, los requisitos académicos y el alcance de la certificación con la fundación.',
@@ -1314,6 +1328,8 @@ export const programs = [
     tagline: 'Pensar la salud desde lo colectivo.',
     summary:
       'Conoce enfoques de promoción, prevención y gestión orientados al bienestar de las comunidades.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     description: [
       'La salud pública estudia las condiciones que influyen en el bienestar colectivo y en las oportunidades de vivir de manera saludable. Esta ficha introduce áreas como determinantes sociales, epidemiología y gestión de iniciativas.',
       'El enfoque propuesto invita a trabajar de forma interdisciplinaria y con participación comunitaria. Los requisitos, la carga académica y la certificación del programa requieren confirmación institucional.',
@@ -1419,6 +1435,8 @@ export const programs = [
     tagline: 'Comunicar con intención. Aprender con criterio.',
     summary:
       'Domina herramientas prácticas de comunicación efectiva, liderazgo, negociación e inteligencia emocional aplicadas al crecimiento personal y profesional.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     duration: 'Aprox. 11 meses',
     workload: '550 horas',
     durationNote:
@@ -1545,6 +1563,8 @@ export const programs = [
     tagline: 'Cada forma de aprender merece un lugar.',
     summary:
       'Reconoce la diversidad del aprendizaje y construye estrategias para una educación más inclusiva.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     duration: '4 niveles de formación',
     workload: '240 horas',
     durationNote:
@@ -1679,6 +1699,8 @@ export const programs = [
     tagline: 'Más comprensión. Más dignidad al envejecer.',
     summary:
       'Estudia el envejecimiento desde una mirada integral, humana y conectada con la comunidad.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     duration: 'Aprox. 19 meses',
     workload: '750 horas',
     durationNote:
@@ -1814,6 +1836,8 @@ export const programs = [
     tagline: 'Conectar saberes para comprender la salud.',
     summary:
       'Explora las relaciones entre procesos psicológicos, sistema nervioso, hormonas e inmunidad.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     duration: 'Aprox. 4 a 6 meses',
     workload: '160 horas',
     durationNote:
@@ -1948,6 +1972,8 @@ export const programs = [
     tagline: 'Conocimiento que promueve respeto y bienestar.',
     summary:
       'Un acercamiento integral a la sexualidad humana, la educación y el acompañamiento interdisciplinario.',
+    // Pega aquí el enlace de YouTube del video introductorio de este programa:
+    introVideo: '',
     duration: 'Aprox. 16 meses',
     workload: '640 horas',
     durationNote:
@@ -2079,11 +2105,9 @@ export const programs = [
   modality: p.practical ? 'Consultar componente práctico' : 'Modalidad virtual',
   // Video institucional heredado. Puede anularse en una ficha concreta con `video: null`.
   video: p.video ?? (p.original ? 'PT6zEhrBaI0' : null),
-  // Video introductorio propio: pega aquí un ID o enlace de YouTube.
-  // Ejemplo: introVideo: 'https://www.youtube.com/watch?v=XXXXXXXXXXX'
-  // Si está vacío, el área muestra «Video introductorio próximamente».
-  // El video institucional heredado queda como enlace secundario cuando existe.
-  introVideo: p.introVideo ?? null,
+  // Cada programa de arriba ya tiene su propio campo `introVideo: ''` para pegar su enlace único de YouTube.
+  // Si queda vacío, la página muestra «Video introductorio próximamente».
+  introVideo: p.introVideo || null,
   introVideoTitle: p.introVideoTitle ?? null,
 }));
 // FOTOGRAFÍAS ORIGINALES. Cada nombre corresponde a un JPG de imagenes/carousel/.

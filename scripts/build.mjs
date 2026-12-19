@@ -933,8 +933,15 @@ function programPage(p, canonicalFile = p.file) {
                   </div>
                 </section>`
             : ''}
-          <!-- Video introductorio: se configura en data/programas.mjs con introVideo. -->
-          <section class="course-block" id="video">
+          <!-- Video introductorio de ${escape(p.name)}.
+               Para publicar el video de este programa sin reconstruir el sitio: pega su enlace de YouTube dentro de data-video="" abajo.
+               Si prefieres regenerar todo con npm run build, pégalo en el campo introVideo de "${p.id}" en data/programas.mjs. -->
+          <section
+            class="course-block"
+            id="video"
+            data-video="${escape(videoId || p.introVideo || '')}"
+            data-video-title="${escape(videoTitle)}"
+          >
             <span class="eyebrow">CONOCE EL PROGRAMA</span>
             <h2>Video introductorio</h2>
             ${videoBlock}
@@ -1198,7 +1205,7 @@ function programPage(p, canonicalFile = p.file) {
 // Genera las 18 fichas y conserva sus nombres de archivo originales.
 for (const p of programs) await write(`vistas/${p.file}`, programPage(p));
 // Alias legible, con canonical a la URL existente para no romper enlaces ni duplicar indexación.
-await write('vistas/psicologia-cognitiva.html', programPage(programs[0], 'psicologia.html'), false);
+await write('vistas/psicologia-clinica.html', programPage(programs[0], 'psicologia.html'), false);
 // ORIENTACIÓN. Explica los pasos y prepara una consulta, sin enviarla automáticamente.
 const admissions = /* HTML */ `<!-- ORIENTACIÓN DE INSCRIPCIÓN. Explica el proceso sin prometer una matrícula automática. -->
   <section class="admissions-hero inner-hero has-wave">

@@ -646,23 +646,103 @@
     openDialog($('#image-dialog'));
   });
 
+  // Extrae el ID de 11 caracteres desde un ID directo o enlace de YouTube (watch, youtu.be, shorts, embed, live).
+  const extractYoutubeId = (value) => {
+    if (!value) return null;
+    const raw = String(value).trim();
+    if (/^[a-zA-Z0-9_-]{11}$/.test(raw)) return raw;
+    try {
+      const parsed = new URL(/^https?:\/\//i.test(raw) ? raw : `https://${raw}`);
+      const host = parsed.hostname.replace(/^www\./, '').replace(/^m\./, '');
+      const candidates = [];
+      if (host === 'youtu.be') candidates.push(parsed.pathname.split('/').filter(Boolean)[0]);
+      if (host === 'youtube.com' || host === 'youtube-nocookie.com') {
+        candidates.push(parsed.searchParams.get('v'));
+        const parts = parsed.pathname.split('/').filter(Boolean);
+        if (['embed', 'shorts', 'live', 'v'].includes(parts[0])) candidates.push(parts[1]);
+      }
+      return candidates.find((id) => /^[a-zA-Z0-9_-]{11}$/.test(id || '')) || null;
+    } catch {
+      return null;
+    }
+  };
+
+  // Si se pegó un enlace de YouTube directamente en #video[data-video], habilita el reproductor de ese programa.
+  const videoSection = $('#video[data-video]');
+  if (videoSection && !$('[data-video-card]', videoSection)) {
+    const videoId = extractYoutubeId(videoSection.dataset.video);
+    if (videoId) {
+      const placeholder = $('.video-placeholder', videoSection);
+      if (placeholder) {
+        const card = document.createElement('div');
+        card.className = 'video-card';
+        card.dataset.videoCard = '';
+        card.dataset.video = videoId;
+        card.dataset.videoTitle =
+          videoSection.dataset.videoTitle || 'Video introductorio del programa';
+
+        const pic = document.createElement('picture');
+        const source = document.createElement('source');
+        source.type = 'image/webp';
+        source.srcset = `${base}assets/optimized/carousel-2021-400.webp 400w, ${base}assets/optimized/carousel-2021-800.webp 800w`;
+        source.sizes = '(max-width: 760px) 94vw, 740px';
+        const img = document.createElement('img');
+        img.src = `${base}imagenes/carousel/2021.jpg`;
+        img.width = 1280;
+        img.height = 847;
+        img.alt = 'Comunidad de Unimaná en una ceremonia de graduación';
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        pic.append(source, img);
+
+        const playBtn = document.createElement('button');
+        playBtn.type = 'button';
+        playBtn.className = 'video-play';
+        playBtn.dataset.playVideo = '';
+        playBtn.dataset.enhanceOnly = '';
+        playBtn.innerHTML =
+          '<svg class="icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 4 12 8-12 8V4Z"></path></svg>';
+        const playLabel = document.createElement('span');
+        playLabel.textContent = 'Reproducir video introductorio';
+        playBtn.append(playLabel);
+
+        card.append(pic, playBtn);
+
+        const note = document.createElement('p');
+        note.className = 'video-note';
+        note.append(
+          'Video introductorio del programa. Solo al reproducirlo se conecta con YouTube. ',
+        );
+        const ytLink = document.createElement('a');
+        ytLink.href = `https://www.youtube.com/watch?v=${videoId}`;
+        ytLink.target = '_blank';
+        ytLink.rel = 'noopener noreferrer';
+        ytLink.textContent = 'Ver directamente en YouTube';
+        note.append(ytLink, '.');
+
+        placeholder.replaceWith(card, note);
+      }
+    }
+  }
+
   // El video existente se conecta a YouTube solamente después de una acción explícita.
-  $$('[data-play-video]').forEach((button) =>
-    button.addEventListener('click', () => {
-      const card = button.closest('[data-video-card]');
-      if (!/^[a-zA-Z0-9_-]{11}$/.test(card.dataset.video)) return;
-      const iframe = document.createElement('iframe');
-      iframe.src = `https://www.youtube-nocookie.com/embed/${card.dataset.video}?rel=0&autoplay=1`;
-      iframe.title = card.dataset.videoTitle || 'Video de la Fundación Cristiana El Maná · UNIMANÁ';
-      iframe.width = '560';
-      iframe.height = '315';
-      iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
-      iframe.setAttribute('allowfullscreen', '');
-      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-      card.replaceChildren(iframe);
-      iframe.focus();
-    }),
-  );
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-play-video]');
+    if (!button) return;
+    const card = button.closest('[data-video-card]');
+    const videoId = card ? extractYoutubeId(card.dataset.video) : null;
+    if (!videoId) return;
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?rel=0&autoplay=1`;
+    iframe.title = card.dataset.videoTitle || 'Video de la Fundación Cristiana El Maná · UNIMANÁ';
+    iframe.width = '560';
+    iframe.height = '315';
+    iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    card.replaceChildren(iframe);
+    iframe.focus();
+  });
 
   // Preparar una consulta NO es enviarla ni confirmar una matrícula.
   // Los datos personales viven solo en esta página: no se envían ni se guardan en el navegador.

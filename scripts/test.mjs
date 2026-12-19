@@ -75,7 +75,7 @@ await test('Todos los HTML: cargan, un H1, sin desbordamiento a 1440 / 390 / 320
   const files = [
     'index.html',
     ...programs.map((p) => 'vistas/' + p.file),
-    'vistas/psicologia-cognitiva.html',
+    'vistas/psicologia-clinica.html',
     'vistas/inscripcion.html',
     'vistas/ingreso.html',
     'vistas/registro.html',
@@ -313,6 +313,32 @@ await test('Diplomados: sección de convenio antes del video con logos y enlaces
   }
   await go('vistas/pedagogia.html');
   assert.equal(await page.locator('#convenio').count(), 0);
+});
+await test('Psicología Clínica y ranura individual de YouTube en los 18 programas', async () => {
+  await go('vistas/psicologia.html');
+  assert.equal(await page.locator('h1').innerText(), 'Psicología Clínica');
+  assert.doesNotMatch(await page.locator('main').innerText(), /cognitiv/i);
+  assert.equal(programs.length, 18);
+  for (const p of programs) {
+    assert.ok('introVideo' in p, `${p.id}: debe tener su campo introVideo propio`);
+    await go('vistas/' + p.file);
+    assert.equal(await page.locator('#video[data-video]').count(), 1, p.file);
+  }
+  // Comprueba que pegar un enlace de YouTube en #video[data-video] habilita el reproductor sin reconstruir.
+  await page.evaluate(() => {
+    const section = document.querySelector('#video');
+    section.dataset.video = 'https://youtu.be/dQw4w9WgXcQ';
+    delete window.UNIMANA_APP_READY;
+  });
+  await page.addScriptTag({ url: url + '/index.min.js' });
+  assert.equal(await page.locator('#video .video-card').count(), 1);
+  assert.equal(await page.locator('#video .video-card').getAttribute('data-video'), 'dQw4w9WgXcQ');
+  assert.equal(await page.locator('#video iframe').count(), 0);
+  await page.locator('#video [data-play-video]').click();
+  assert.match(
+    await page.locator('#video iframe').getAttribute('src'),
+    /youtube-nocookie\.com\/embed\/dQw4w9WgXcQ/,
+  );
 });
 await test('Formulario: errores, preparación local, sin fetch ni credenciales almacenadas', async () => {
   await go('vistas/inscripcion.html?programa=pnl&motivo=beca');

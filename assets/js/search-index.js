@@ -2,10 +2,10 @@
 // Cada entrada tiene título, categoría, descripción y enlace. La búsqueda funciona sin servicios externos.
 window.UNIMANA_SEARCH = [
   {
-    title: 'Psicología',
+    title: 'Psicología Clínica',
     label: 'Profesionales y técnicos',
     description:
-      'Explora la percepción, la memoria y el lenguaje en nuestro curso especializado en Psicología Cognitiva. Perfil del egresado, competencias y áreas de aplicación.',
+      'Explora la evaluación psicológica, el bienestar emocional y los fundamentos de la intervención en Psicología Clínica. Perfil del egresado, competencias y áreas de aplicación.',
     url: 'vistas/psicologia.html',
   },
   {
